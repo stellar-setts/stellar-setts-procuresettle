@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Scaffold transferred into `stellar-setts` with full git history; workflows and inherited automation intentionally excluded.
+- Repository references updated to `stellar-setts-procuresettle` across documentation and code.
+
 All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/).
