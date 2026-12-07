@@ -1,7 +1,7 @@
-# ProcureSettle persistent storage data model
+# stellar-setts-procuresettle persistent storage data model
 
 This specification documents the Soroban persistent storage architecture used by
-ProcureSettle, including persistent keys (`DataKey`), contract struct fields,
+stellar-setts-procuresettle, including persistent keys (`DataKey`), contract struct fields,
 storage layout, and the architectural rationale for granular entry separation.
 
 All types and constants are defined in
@@ -11,7 +11,7 @@ All types and constants are defined in
 
 ## 1. Storage architecture & `DataKey`
 
-ProcureSettle uses Soroban's **persistent** storage durability (`env.storage().persistent()`)
+stellar-setts-procuresettle uses Soroban's **persistent** storage durability (`env.storage().persistent()`)
 for all business records. No temporary or instance storage is used for purchase
 orders, line items, or receipts.
 
@@ -42,7 +42,7 @@ enum DataKey {
 ## 2. Granular storage rationale: bounding deserialization costs
 
 Rather than storing line collections directly inside `PurchaseOrder` or `Receipt`
-records as nested vectors, ProcureSettle separates each line into its own
+records as nested vectors, stellar-setts-procuresettle separates each line into its own
 discrete storage entry keyed by `(po_id, line_id)` and `(po_id, receipt_id, line_id)`.
 
 ### Why lines are stored as separate keys

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-# Demonstrate the complete ProcureSettle lifecycle against a local Stellar
+# Demonstrate the complete stellar-setts-procuresettle lifecycle against a local Stellar
 # standalone container using the Stellar CLI.
 
 set -euo pipefail
@@ -9,7 +9,7 @@ usage() {
   cat <<'EOF'
 Usage: scripts/demo-flow.sh [options]
 
-Run the complete ProcureSettle flagship flow against a local Stellar network.
+Run the complete stellar-setts-procuresettle flagship flow against a local Stellar network.
 
 Prerequisites:
   - Docker with the Docker daemon running
@@ -90,8 +90,8 @@ supplier=$("${stellar_cli[@]}" keys public-key supplier)
 printf '  issuer:   %s\n  buyer:    %s\n  supplier: %s\n' "$issuer" "$buyer" "$supplier"
 
 step "2/6 Building and deploying contracts"
-stellar contract build --locked --package procuresettle >/dev/null
-wasm="$PWD/target/wasm32v1-none/release/procuresettle.wasm"
+stellar contract build --locked --package stellar-setts-procuresettle >/dev/null
+wasm="$PWD/target/wasm32v1-none/release/stellar-setts-procuresettle.wasm"
 [[ -f "$wasm" ]] || die "built WASM was not found at $wasm"
 
 asset="PSET:$issuer"

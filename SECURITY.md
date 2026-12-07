@@ -16,7 +16,7 @@ the project.
 
 ## Scope
 
-This policy covers the ProcureSettle Soroban contract
+This policy covers the stellar-setts-procuresettle Soroban contract
 (`contracts/po-settlement/`), its authorization and settlement behavior,
 arithmetic, token interactions, storage lifecycle, and the repository's
 verification scripts where a security impact is demonstrated. Issues that only

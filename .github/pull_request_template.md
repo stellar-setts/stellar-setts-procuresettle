@@ -20,7 +20,7 @@ Fixes #
 
 - [ ] `cargo fmt --all -- --check`
 - [ ] `cargo test --workspace --locked`
-- [ ] `stellar contract build --locked --package procuresettle`
+- [ ] `stellar contract build --locked --package stellar-setts-procuresettle`
 
 ## Breaking changes or public interface changes
 

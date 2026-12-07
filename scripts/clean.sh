@@ -7,7 +7,7 @@ usage() {
 Usage: ./scripts/clean.sh [OPTIONS]
 
 Safely remove build targets, stray WASM outputs, Python cache files, and
-temporary test configs from the ProcureSettle repository.
+temporary test configs from the stellar-setts-procuresettle repository.
 
 Targets removed:
   - target/
@@ -60,7 +60,7 @@ if [[ -z "$repo_root" || "$repo_root" == "/" ]]; then
 fi
 
 if [[ ! -f "$repo_root/Cargo.toml" || ! -f "$repo_root/contracts/po-settlement/Cargo.toml" ]]; then
-  echo "Error: expected ProcureSettle repository root at '$repo_root' (Cargo.toml not found)." >&2
+  echo "Error: expected stellar-setts-procuresettle repository root at '$repo_root' (Cargo.toml not found)." >&2
   exit 1
 fi
 

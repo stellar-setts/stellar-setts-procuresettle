@@ -5,8 +5,8 @@ blank_issues_enabled: true
 
 contact_links:
   - name: Documentation
-    url: https://github.com/starboytiimz/procuresettle#readme
+    url: https://github.com/stellar-setts/stellar-setts-procuresettle#readme
     about: Check the README for usage information
   - name: Discussions
-    url: https://github.com/starboytiimz/procuresettle/discussions
+    url: https://github.com/stellar-setts/stellar-setts-procuresettle/discussions
     about: Start a discussion for questions or ideas

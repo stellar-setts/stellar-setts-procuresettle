@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/starboytiimz/procuresettle/schemas/line-input.schema.json",
-  "title": "ProcureSettle PO line inputs",
+  "$id": "https://github.com/stellar-setts/stellar-setts-procuresettle/schemas/line-input.schema.json",
+  "title": "stellar-setts-procuresettle PO line inputs",
   "description": "Line items supplied to create_po, mirroring the contract's LineInput struct. The array must hold between 1 and MAX_LINES (8) entries, and each line_id must be unique because the contract rejects duplicate line IDs.",
   "type": "array",
   "minItems": 1,

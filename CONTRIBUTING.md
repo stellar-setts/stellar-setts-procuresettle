@@ -1,6 +1,6 @@
-# Contributing to ProcureSettle
+# Contributing to stellar-setts-procuresettle
 
-ProcureSettle is a Soroban purchase-order settlement contract. Keep changes
+stellar-setts-procuresettle is a Soroban purchase-order settlement contract. Keep changes
 focused on the contract's accepted-quantity settlement workflow, its evidence,
 or the contributor experience. Do not describe a proposed capability as
 implemented until code and evidence support that claim.
@@ -82,7 +82,7 @@ bash scripts/check-formatting.sh
 cargo +1.95.0 clippy --workspace --all-targets --locked -- -D warnings
 cargo +1.95.0 test --workspace --locked
 git diff --exit-code Cargo.lock
-stellar contract build --locked --package procuresettle
+stellar contract build --locked --package stellar-setts-procuresettle
 python3 scripts/verify-evidence-checksums.py
 ```
 
@@ -168,7 +168,7 @@ creating equivalent funded local identities and SAC), invoke:
 ```sh
 python3 scripts/local-flagship-proof.py \
   --config-dir "$STELLAR_CONFIG_DIR" \
-  --wasm target/wasm32v1-none/release/procuresettle.wasm \
+  --wasm target/wasm32v1-none/release/stellar-setts-procuresettle.wasm \
   --report-dir "$REPORT_DIR" \
   --issuer-identity stage6-issuer \
   --buyer-identity stage6-buyer --buyer-address "$STAGE6_BUYER" \
@@ -201,7 +201,7 @@ Use the same local network, identities, SAC, and WASM prepared by the
 ```sh
 python3 scripts/local-cancellation-proof.py \
   --config-dir "$STELLAR_CONFIG_DIR" \
-  --wasm target/wasm32v1-none/release/procuresettle.wasm \
+  --wasm target/wasm32v1-none/release/stellar-setts-procuresettle.wasm \
   --report-dir "$REPORT_DIR" \
   --issuer-identity stage6-issuer \
   --buyer-identity stage6-buyer --buyer-address "$STAGE6_BUYER" \
@@ -233,7 +233,7 @@ creates public test transactions and consumes Testnet fees:
 ```sh
 python3 scripts/testnet-flagship-proof.py \
   --config-dir "$STELLAR_CONFIG_DIR" \
-  --wasm target/wasm32v1-none/release/procuresettle.wasm \
+  --wasm target/wasm32v1-none/release/stellar-setts-procuresettle.wasm \
   --report-dir "$REPORT_DIR" \
   --issuer-identity "$ISSUER_IDENTITY" \
   --buyer-identity "$BUYER_IDENTITY" \

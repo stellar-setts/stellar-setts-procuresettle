@@ -1,4 +1,4 @@
-ProcureSettle local cancellation with supplier-auth failure diagnostics
+stellar-setts-procuresettle local cancellation with supplier-auth failure diagnostics
 Recorded: 2026-11-06
 Verdict: PASS
 
@@ -34,7 +34,7 @@ Execution environment:
 Reproduction command:
   /tmp/procuresettle-sdk-venv/bin/python scripts/local-cancellation-proof.py
     --config-dir /tmp/procuresettle-cancellation-config
-    --wasm target/wasm32v1-none/release/procuresettle.wasm
+    --wasm target/wasm32v1-none/release/stellar-setts-procuresettle.wasm
     --report-dir /tmp/procuresettle-cancellation-final
     --issuer-identity stage6-issuer
     --buyer-identity stage6-buyer --buyer-address GDLOCANTD6KYJSLRZ26CGV2QRPVZZTAJ7LXCQGNKWCWJFOVFB4PFUOOM

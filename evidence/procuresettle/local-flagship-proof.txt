@@ -40,7 +40,7 @@ STDOUT:
 STDERR:
 
 
-$ stellar --config-dir <local-config> contract deploy --wasm <repository-root>/target/wasm32v1-none/release/procuresettle.wasm --source-account f1-issuer --network local
+$ stellar --config-dir <local-config> contract deploy --wasm <repository-root>/target/wasm32v1-none/release/stellar-setts-procuresettle.wasm --source-account f1-issuer --network local
 EXIT=0
 STDOUT:
 CARTAOBTFH4WCRP6GH6OLZLUZIWRACKSCMGN5N7VJNYMONYWO4DYQ5AM
@@ -1053,7 +1053,7 @@ STDOUT:
 STDERR:
 
 
-$ stellar --config-dir <local-config> contract deploy --wasm <repository-root>/target/wasm32v1-none/release/procuresettle.wasm --source-account f1-issuer --network local
+$ stellar --config-dir <local-config> contract deploy --wasm <repository-root>/target/wasm32v1-none/release/stellar-setts-procuresettle.wasm --source-account f1-issuer --network local
 EXIT=0
 STDOUT:
 CCB6KQHVXJM5ORYPVTJNMCKPDY2CW5WG237ILKNABJQVYEC5PDU6BIZM
@@ -1521,7 +1521,7 @@ STDOUT:
 STDERR:
 
 
-$ stellar --config-dir <local-config> contract deploy --wasm <repository-root>/target/wasm32v1-none/release/procuresettle.wasm --source-account f1-issuer --network local
+$ stellar --config-dir <local-config> contract deploy --wasm <repository-root>/target/wasm32v1-none/release/stellar-setts-procuresettle.wasm --source-account f1-issuer --network local
 EXIT=0
 STDOUT:
 CBSPFIBXOMX5GAMPKCWRSBVKMQLGUSIXADIZMECUT52CLQUMHENBDUNY
@@ -1989,7 +1989,7 @@ STDOUT:
 STDERR:
 
 
-$ stellar --config-dir <local-config> contract deploy --wasm <repository-root>/target/wasm32v1-none/release/procuresettle.wasm --source-account f1-issuer --network local
+$ stellar --config-dir <local-config> contract deploy --wasm <repository-root>/target/wasm32v1-none/release/stellar-setts-procuresettle.wasm --source-account f1-issuer --network local
 EXIT=0
 STDOUT:
 CBTLOEQCQWU7ZCCWMGOPGWVUHJOLTUK747NFC4GV7ZUUES3DG5BXHTF7
@@ -3257,7 +3257,7 @@ SEMANTIC_SUMMARY_JSON:
   },
   "stellar_cli": "stellar 28.1.0 (c0f4d0da891bbf214c08b8c5035ae6db80e9a3bd)\nstellar-xdr 28.0.0 (d0f1330e43c3a2c0c616da30698b24140d4eea72)\nxdr (9c9c145953e80990d6ff1ae3a6a973a0ce6d0694)",
   "wasm": {
-    "path": "<repository-root>/target/wasm32v1-none/release/procuresettle.wasm",
+    "path": "<repository-root>/target/wasm32v1-none/release/stellar-setts-procuresettle.wasm",
     "sha256": "78b5c6dec22ad1cea497223ff411af544dcd1e9fd613b85514f2c5ae03873a7c",
     "size": 25484
   }

@@ -1,6 +1,6 @@
 # Checked arithmetic for settlement amounts
 
-ProcureSettle stores unit prices, order totals, funded amounts, payouts and
+stellar-setts-procuresettle stores unit prices, order totals, funded amounts, payouts and
 refunds as signed 128-bit integers (`i128`) in the settlement token's
 smallest unit. Quantities are whole units stored as unsigned 64-bit integers
 (`u64`). Convert prices to base units at the client boundary before

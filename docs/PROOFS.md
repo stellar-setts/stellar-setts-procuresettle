@@ -19,8 +19,8 @@ python3 -m venv "$work/venv"
 source "$work/venv/bin/activate"
 python -m pip install -r requirements-proof.txt
 rustup target add --toolchain 1.95.0 wasm32v1-none
-stellar contract build --locked --package procuresettle
-wasm=target/wasm32v1-none/release/procuresettle.wasm
+stellar contract build --locked --package stellar-setts-procuresettle
+wasm=target/wasm32v1-none/release/stellar-setts-procuresettle.wasm
 size=$(stat -c %s "$wasm")
 digest=$(sha256sum "$wasm" | cut -d ' ' -f1)
 ```

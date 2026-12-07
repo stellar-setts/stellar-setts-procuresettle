@@ -1,7 +1,7 @@
-# ProcureSettle FAQ
+# stellar-setts-procuresettle FAQ
 
 Frequently asked questions for developers building, testing, and integrating
-ProcureSettle. Read [`/README.md`](../README.md) first for the implemented
+stellar-setts-procuresettle. Read [`/README.md`](../README.md) first for the implemented
 flow, and see [`docs/ARCHITECTURE.md`](ARCHITECTURE.md) for the overall
 structure. For a quick environment setup, follow
 [`docs/QUICKSTART.md`](QUICKSTART.md).
@@ -10,13 +10,13 @@ structure. For a quick environment setup, follow
 
 `MAX_LINES` is a conservative v0.1 invocation bound in `contracts/po-settlement/src/lib.rs`. The recorded reason is that each line uses a separate persistent entry, so the cap bounds caller input, duplicate-line checking, and total-value calculation. [`docs/LIMITATIONS.md`](LIMITATIONS.md) records the resulting rule: a purchase order can contain at most eight lines. The code and docs give no further rationale; this is a v0.1 limit, not a claim about a future configurable size.
 
-## Does ProcureSettle support fractional quantities or decimal prices?
+## Does stellar-setts-procuresettle support fractional quantities or decimal prices?
 
 No. Quantities (`ordered_quantity`, `quantity_delta`, and `accepted_quantity`) are unsigned integers, and unit prices, totals, funding, payouts, and refunds are signed integers in the selected token's integer base units. `LineInput.unit_price` is documented as positive token base units per whole quantity unit, and settlement calculates `quantity_delta × unit_price` with checked integer arithmetic. There is no decimal quantity scale, currency conversion, tax, fee, discount, shipping, quality adjustment, or tolerance calculation. Any human-readable decimal rendering is therefore a client concern; the contract does not convert or format amounts. See [`docs/LIMITATIONS.md`](LIMITATIONS.md) and [`docs/DECIMALS.md`](DECIMALS.md).
 
 ## How does quantity-derived settlement differ from milestone escrow?
 
-Generic milestone escrow releases predetermined amounts. ProcureSettle stores ordered quantities and unit prices instead of milestone amounts: `create_po` records the line terms and derives the total, `fund_po` transfers that exact total into the contract, and `submit_receipt` records the supplier's asserted per-line quantity deltas without paying them. `accept_receipt_and_settle` then requires the recorded buyer's authorization, rechecks the currently remaining quantities, derives the payout from each newly accepted delta at its stored unit price, increments the accepted quantities, and transfers only that value to the supplier. `receipt_value` provides a read-only preview, and final full acceptance closes the PO. The preview is advisory: settlement recomputes the payout from live state, so a stale receipt can fail with `QuantityExceedsRemaining` while leaving token balances unchanged. See [`docs/LIMITATIONS.md`](LIMITATIONS.md) and the README's receipt-preflight section.
+Generic milestone escrow releases predetermined amounts. stellar-setts-procuresettle stores ordered quantities and unit prices instead of milestone amounts: `create_po` records the line terms and derives the total, `fund_po` transfers that exact total into the contract, and `submit_receipt` records the supplier's asserted per-line quantity deltas without paying them. `accept_receipt_and_settle` then requires the recorded buyer's authorization, rechecks the currently remaining quantities, derives the payout from each newly accepted delta at its stored unit price, increments the accepted quantities, and transfers only that value to the supplier. `receipt_value` provides a read-only preview, and final full acceptance closes the PO. The preview is advisory: settlement recomputes the payout from live state, so a stale receipt can fail with `QuantityExceedsRemaining` while leaving token balances unchanged. See [`docs/LIMITATIONS.md`](LIMITATIONS.md) and the README's receipt-preflight section.
 
 ## Can purchase orders be amended after acceptance?
 
@@ -46,10 +46,10 @@ and confirm the first line of `stellar --version` reports `28.1.0`. Then build
 the contract from the repository root:
 
 ```sh
-stellar contract build --locked --package procuresettle
+stellar contract build --locked --package stellar-setts-procuresettle
 ```
 
-The build produces `target/wasm32v1-none/release/procuresettle.wasm`. The full
+The build produces `target/wasm32v1-none/release/stellar-setts-procuresettle.wasm`. The full
 setup steps, including the pinned Quickstart image for local-ledger proofs, are
 in [`CONTRIBUTING.md`](../CONTRIBUTING.md) and
 [`docs/QUICKSTART.md`](QUICKSTART.md). If setup fails, see
@@ -68,7 +68,7 @@ cargo test --workspace --locked
 
 Each test starts from a fresh `fixture()` that generates buyer, supplier, and
 issuer addresses, registers a Stellar Asset Contract token, and registers the
-ProcureSettle contract, so tests share no state. A test failure usually means
+stellar-setts-procuresettle contract, so tests share no state. A test failure usually means
 one of the explicit assertions failed: state or token balances did not move as
 expected, the wrong party would have had to sign (the `authorized_*` helpers
 use exact `mock_auths`), a rejected call left partial state behind, or an
@@ -123,7 +123,7 @@ token-side behavior the contract depends on.
 
 ## How does storage TTL renewal work, and what should I know about gas and resources?
 
-Every Soroban entry has a time-to-live measured in ledgers, and ProcureSettle
+Every Soroban entry has a time-to-live measured in ledgers, and stellar-setts-procuresettle
 uses the standard bump-on-access pattern. `extend_contract_ttl()` runs at the
 start of every public function and renews the contract instance and Wasm code.
 Mutating calls additionally renew the PO header, every PO line, and (where

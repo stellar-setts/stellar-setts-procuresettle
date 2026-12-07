@@ -1,13 +1,13 @@
-# ProcureSettle evidence
+# stellar-setts-procuresettle evidence
 
-> **Project identity:** The product was renamed from LineSettle to ProcureSettle
+> **Project identity:** The product was renamed from LineSettle to stellar-setts-procuresettle
 > after the historical evidence below was produced. Pre-rename proof retains the
 > LineSettle name and artifact identity; proof produced after the rename uses
-> ProcureSettle. Historical source SHAs and hashes are preserved as recorded.
+> stellar-setts-procuresettle. Historical source SHAs and hashes are preserved as recorded.
 
 ## Product claim
 
-ProcureSettle settles a fully funded purchase order by calculating supplier
+stellar-setts-procuresettle settles a fully funded purchase order by calculating supplier
 payouts from buyer-accepted per-line receipt quantities using immutable stored
 unit prices.
 
@@ -106,22 +106,22 @@ buyer and supplier returning HTTP 200. Persistent funding or Horizon failure
 still fails the job before the proof runs.
 
 The previous hosted run on source `abc1759f73d059870efb70bb2ffb9de9d62a8de9`,
-[run 41080992916](https://github.com/starboytiimz/procuresettle/actions/runs/41080992916),
+[run 41080992916](https://github.com/stellar-setts/stellar-setts-procuresettle/actions/runs/41080992916),
 passed `verify` but failed during account setup before either proof ran:
 Friendbot returned HTTP 502 and then 200, while Horizon account requests
 returned HTTP 503 through that workflow's five attempts. It produced no proof
 artifact. This remains a historical failure record.
 
 On 2026-11-06, the earlier hosted run
-[42148702120](https://github.com/starboytiimz/procuresettle/actions/runs/42148702120)
+[42148702120](https://github.com/stellar-setts/stellar-setts-procuresettle/actions/runs/42148702120)
 checked out the exact source revision
-[`25726ae01f2e53e56cd94f43521db414992fa18b`](https://github.com/starboytiimz/procuresettle/commit/25726ae01f2e53e56cd94f43521db414992fa18b).
+[`25726ae01f2e53e56cd94f43521db414992fa18b`](https://github.com/stellar-setts/stellar-setts-procuresettle/commit/25726ae01f2e53e56cd94f43521db414992fa18b).
 The concise reproduction and review brief is in
 [`docs/REVIEWER-PACKET.md`](REVIEWER-PACKET.md).
-The [`verify` job](https://github.com/starboytiimz/procuresettle/actions/runs/42148702120/job/127666355221)
+The [`verify` job](https://github.com/stellar-setts/stellar-setts-procuresettle/actions/runs/42148702120/job/127666355221)
 passed formatting, all 64 workspace tests, proof-script compilation and
 evidence checksums, Stellar CLI version verification, and contract build. The
-[`flagship` job](https://github.com/starboytiimz/procuresettle/actions/runs/42148702120/job/127666354916)
+[`flagship` job](https://github.com/stellar-setts/stellar-setts-procuresettle/actions/runs/42148702120/job/127666354916)
 passed pinned Quickstart image verification and protocol-28 network setup,
 including the Horizon account API readiness check, then executed both local
 proofs and uploaded the raw proof artifact. The image digest was
@@ -143,13 +143,13 @@ remain the durable records.
 ### Latest hosted proof on `ebeefae`
 
 On 2026-11-06, hosted run
-[`42155230066`](https://github.com/starboytiimz/procuresettle/actions/runs/42155230066)
+[`42155230066`](https://github.com/stellar-setts/stellar-setts-procuresettle/actions/runs/42155230066)
 tested source revision
-[`ebeefae7a2e6765a2cb166d3b77be63656fd3d56`](https://github.com/starboytiimz/procuresettle/commit/ebeefae7a2e6765a2cb166d3b77be63656fd3d56).
-The [`verify` job](https://github.com/starboytiimz/procuresettle/actions/runs/42155230066/job/127687683885)
-and [`flagship` job](https://github.com/starboytiimz/procuresettle/actions/runs/42155230066/job/127687683545)
+[`ebeefae7a2e6765a2cb166d3b77be63656fd3d56`](https://github.com/stellar-setts/stellar-setts-procuresettle/commit/ebeefae7a2e6765a2cb166d3b77be63656fd3d56).
+The [`verify` job](https://github.com/stellar-setts/stellar-setts-procuresettle/actions/runs/42155230066/job/127687683885)
+and [`flagship` job](https://github.com/stellar-setts/stellar-setts-procuresettle/actions/runs/42155230066/job/127687683545)
 both passed. Its `procuresettle-hosted-flagship-proof` artifact is ID
-`13474451394`, available as a [download from the workflow run](https://github.com/starboytiimz/procuresettle/actions/runs/42155230066#artifacts)
+`13474451394`, available as a [download from the workflow run](https://github.com/stellar-setts/stellar-setts-procuresettle/actions/runs/42155230066#artifacts)
 through December 6, 2026. Both proof summaries identify `ebeefae` as the
 tested source revision. The contract files are unchanged between this revision
 and `25726ae`; this is the newest project-controlled hosted execution, not an
@@ -167,14 +167,14 @@ as evidence for that revision.
 
 On 2026-11-06, the cancellation harness executed against a real standalone
 Quickstart ledger. The contract source revision was
-[`abc1759f73d059870efb70bb2ffb9de9d62a8de9`](https://github.com/starboytiimz/procuresettle/commit/abc1759f73d059870efb70bb2ffb9de9d62a8de9),
+[`abc1759f73d059870efb70bb2ffb9de9d62a8de9`](https://github.com/stellar-setts/stellar-setts-procuresettle/commit/abc1759f73d059870efb70bb2ffb9de9d62a8de9),
 tree `7fccf2e8b1f3bef60a578115013729fa31d2879e`. The contract source files
 match that commit. The initial proof harness was an uncommitted working-tree
 file with SHA-256
 `d1433df2a7555b979ecb175e0113ae29d0df9606312fedd8cb7ff051db9d627c`; the
 authorization-diagnostic rerun used SHA-256
 `fee53274585f4a5eb183e071b11f065743a075b68f205c95a82c6585d79de991`.
-The built `procuresettle.wasm` was 25,484 bytes with SHA-256
+The built `stellar-setts-procuresettle.wasm` was 25,484 bytes with SHA-256
 `78b5c6dec22ad1cea497223ff411af544dcd1e9fd613b85514f2c5ae03873a7c`.
 
 The local ledger container used
@@ -216,7 +216,7 @@ the exact Python dependencies from
 ```sh
 python3 scripts/local-cancellation-proof.py \
   --config-dir "$STELLAR_CONFIG_DIR" \
-  --wasm target/wasm32v1-none/release/procuresettle.wasm \
+  --wasm target/wasm32v1-none/release/stellar-setts-procuresettle.wasm \
   --report-dir "$REPORT_DIR" \
   --issuer-identity stage6-issuer \
   --buyer-identity stage6-buyer --buyer-address "$STAGE6_BUYER" \
@@ -240,7 +240,7 @@ Python 3, and Docker. From the repository root:
 ```sh
 cargo +1.95.0 fmt --all -- --check
 cargo +1.95.0 test --workspace --locked
-stellar contract build --locked --package procuresettle
+stellar contract build --locked --package stellar-setts-procuresettle
 ```
 
 For the full local ledger proof, use the `flagship` job in
@@ -277,7 +277,7 @@ config. Its CLI invocation is:
 ```sh
 python3 scripts/testnet-flagship-proof.py \
   --config-dir "$STELLAR_CONFIG_DIR" \
-  --wasm target/wasm32v1-none/release/procuresettle.wasm \
+  --wasm target/wasm32v1-none/release/stellar-setts-procuresettle.wasm \
   --report-dir "$REPORT_DIR" \
   --issuer-identity "$ISSUER_IDENTITY" \
   --buyer-identity "$BUYER_IDENTITY" \
@@ -302,7 +302,7 @@ and the resettable-network limitation.
   upstream connection is claimed.
 - There is no physical-delivery proof: receipt quantities are submitted by the
   supplier and accepted by the buyer.
-- A public ProcureSettle Stellar Testnet flagship proof is recorded below. No
+- A public stellar-setts-procuresettle Stellar Testnet flagship proof is recorded below. No
   Mainnet deployment or proof is claimed.
 - Cancellation is demonstrated in the local-ledger proof above; no public
   network cancellation proof is claimed.
@@ -315,8 +315,8 @@ and the resettable-network limitation.
 
 ## Public Stellar Testnet flagship proof
 
-The following proof used the ProcureSettle artifact built from source
-[`1e114630cda64260235dd9f4b61456b73c56f9f9`](https://github.com/starboytiimz/procuresettle/commit/1e114630cda64260235dd9f4b61456b73c56f9f9),
+The following proof used the stellar-setts-procuresettle artifact built from source
+[`1e114630cda64260235dd9f4b61456b73c56f9f9`](https://github.com/stellar-setts/stellar-setts-procuresettle/commit/1e114630cda64260235dd9f4b61456b73c56f9f9),
 tree `c333da06cdf60169f0b03f323da09a6f983ef521`. The deployed contract is
 `CB2N2TJDMINCTXWPGMDZI7LNTMQYHC5ZYTT24YJKIPRQLP5UOAUSICEG`. The Stellar CLI
 deployment flow submitted separate transactions for code upload and contract
@@ -325,7 +325,7 @@ instance creation: WASM code upload/install transaction
 then contract instance creation/deployment transaction
 [`cbe56d1f20de2f97c8af9641ccd4dced2e356d9a1b6a347c9829e0a96274e8d6`](https://stellar.expert/explorer/testnet/tx/cbe56d1f20de2f97c8af9641ccd4dced2e356d9a1b6a347c9829e0a96274e8d6),
 which created the contract ID above and invoked `__constructor` against the
-same WASM hash. The artifact was `procuresettle.wasm`, 25,484 bytes, SHA-256
+same WASM hash. The artifact was `stellar-setts-procuresettle.wasm`, 25,484 bytes, SHA-256
 `78b5c6dec22ad1cea497223ff411af544dcd1e9fd613b85514f2c5ae03873a7c`.
 
 The run used Stellar CLI 28.1.0, Rust/Cargo 1.95.0, `soroban-sdk` 28.0.0,
@@ -414,13 +414,13 @@ archive persistent entries; those entries must be restored through normal
 Soroban transaction restoration before contract execution can use them. The
 repair does not provide an off-contract restoration service.
 
-## Current ProcureSettle artifact
+## Current stellar-setts-procuresettle artifact
 
 The product was renamed from LineSettle without changing settlement behavior.
-The first ProcureSettle release build was produced from source revision
+The first stellar-setts-procuresettle release build was produced from source revision
 [`2e91c98440b20d26165bfe21186ded607072234c`](https://github.com/starboytiimz/linesettle/commit/2e91c98440b20d26165bfe21186ded607072234c),
-tree `d6b008c68a4a3ad82d2af8d96ff9d007c5f62fe6`. The package is `procuresettle`
-and the artifact is `target/wasm32v1-none/release/procuresettle.wasm`, 25,484
+tree `d6b008c68a4a3ad82d2af8d96ff9d007c5f62fe6`. The package is `stellar-setts-procuresettle`
+and the artifact is `target/wasm32v1-none/release/stellar-setts-procuresettle.wasm`, 25,484
 bytes, SHA-256
 `78b5c6dec22ad1cea497223ff411af544dcd1e9fd613b85514f2c5ae03873a7c`.
 Rust/Cargo 1.95.0, `soroban-sdk` 28.0.0, Stellar CLI 28.1.0, and
@@ -435,7 +435,7 @@ with process exit 1 / `QuantityExceedsRemaining` (#14), with no compared
 economic state or balance mutation. Three repeat controls also reproduced
 56/44 and the same terminal accounting. Full raw CLI output, source/tool/image
 provenance, deployment and SAC IDs, and checksums are preserved in
-[`evidence/procuresettle/`](../evidence/procuresettle/). The fresh network used
+[`stellar-setts/stellar-setts-procuresettle/`](../stellar-setts/stellar-setts-procuresettle/). The fresh network used
 `stellar/quickstart:latest`, resolved for this run to
 `sha256:4f8dfd693deba57fddef7f0bc722e4782c2e606c8675e3adc5438cebae249295`;
 the tag remains floating.
@@ -451,7 +451,7 @@ identity while preserving the contract's settlement semantics.
 This is a read-only compatibility proof against the public Movix repository at
 immutable commit
 [`05f2ba1dbe72a8f46e546b4509281e54933708e4`](https://github.com/chrissstellee/Movix/tree/05f2ba1dbe72a8f46e546b4509281e54933708e4).
-ProcureSettle used the exact integer quantities and base-unit prices in Movix's
+stellar-setts-procuresettle used the exact integer quantities and base-unit prices in Movix's
 `MOVIX-PO-0001` fixture: line 1 is 2 x 125,000,000 = 250,000,000; line 2 is 3
 x 72,500,000 = 217,500,000; the independently recomputed total is 467,500,000.
 The fixture, source blob identities, mapping, and explicit non-mappings are in
@@ -461,11 +461,11 @@ The fixture, source blob identities, mapping, and explicit non-mappings are in
 
 There are four distinct claims to keep separate:
 
-- **Integration:** none. ProcureSettle is not called by Movix, and no shared
+- **Integration:** none. stellar-setts-procuresettle is not called by Movix, and no shared
   code or deployment exists.
 - **Read-only compatibility check:** the source checker verifies a pinned
   Movix commit, selected source blobs, fixture values, and workflow boundaries.
-  The separate Testnet proof exercised ProcureSettle using values mapped from
+  The separate Testnet proof exercised stellar-setts-procuresettle using values mapped from
   that fixture. Neither changes Movix state or invokes Movix code.
 - **Source-level compatibility:** limited to the mapped integer line numbers,
   quantities, and base-unit prices described below. It does not establish
@@ -485,7 +485,7 @@ approved fixture or test environment. Do not use Movix production systems or
 assets.
 
 Count external validation as successful only when a named independent reviewer
-or maintainer, their project/role, the reviewed ProcureSettle commit, the exact
+or maintainer, their project/role, the reviewed stellar-setts-procuresettle commit, the exact
 fixture/harness revision, and their observed results are recorded in a new
 evidence entry. For execution validation, preserve the command or CI run,
 network/ledger identity, artifact digest, successful transaction results or
@@ -501,11 +501,11 @@ defer split shipments, multiple lots, partial delivery, and partial release.
 Its [AGR-03 quantity-change boundary](https://github.com/chrissstellee/Movix/blob/05f2ba1dbe72a8f46e546b4509281e54933708e4/docs/Movix-ASEAN-Agricultural-Trade-Pivot.md)
 uses amendment or exception/refund handling rather than silently deriving a
 new payable amount, and the reviewed [escrow implementation](https://github.com/chrissstellee/Movix/blob/05f2ba1dbe72a8f46e546b4509281e54933708e4/contracts/escrow/src/lib.rs)
-releases the whole order after delivery confirmation. ProcureSettle therefore
+releases the whole order after delivery confirmation. stellar-setts-procuresettle therefore
 demonstrates a settlement primitive for a workflow Movix leaves deferred; this
 is not a drop-in implementation of Movix's current MVP policy.
 
-Using a new Testnet asset `MVXP` and a fresh ProcureSettle instance, the mapped
+Using a new Testnet asset `MVXP` and a fresh stellar-setts-procuresettle instance, the mapped
 PO funded 467,500,000 base units. Receipt 1 (1 / 1) independently calculated
 and actually transferred 197,500,000. A receipt (2 / 1), valid against the
 original terms, was then rejected after receipt 1 made it stale: the CLI exited
@@ -517,19 +517,19 @@ values of 467,500,000, refunded value 0, and final MVXP balances of buyer 0,
 supplier 467,500,000, and contract 0.
 
 This is a read-only compatibility proof. Movix does not integrate, use, endorse,
-or adopt ProcureSettle, and the proof does not implement Movix's current
+or adopt stellar-setts-procuresettle, and the proof does not implement Movix's current
 amendment/exception lifecycle. It maps only line numbers, integer quantities,
 and base-unit unit prices. It does not map organization authentication, terms,
 shipment/delivery hashes, disputes, amendments, escrow state, UI, or the Movix
 fixture asset; it does not establish fractional quantity, fee, tax, discount,
 shipping, quality adjustment, tolerance, or general ERP compatibility.
 
-The proof used ProcureSettle source `8153c07af135768823561dc548f15e1f70db2b57`
+The proof used stellar-setts-procuresettle source `8153c07af135768823561dc548f15e1f70db2b57`
 (tree `fe9cf64605aa6b938c58805ad26417f8fd455318`) and
-`procuresettle.wasm`, 25,484 bytes, SHA-256
+`stellar-setts-procuresettle.wasm`, 25,484 bytes, SHA-256
 `78b5c6dec22ad1cea497223ff411af544dcd1e9fd613b85514f2c5ae03873a7c`.
 Stellar CLI 28.1.0, Rust/Cargo 1.95.0, `soroban-sdk` 28.0.0, and public
-Testnet Protocol 29 were used. The fresh ProcureSettle contract instance is
+Testnet Protocol 29 were used. The fresh stellar-setts-procuresettle contract instance is
 `CDGZXUY4VRWKJ6GQMOPPWL6J3DR3ITXSHJICRCWG3VPG44YR7VIJ6JYK`; the proof asset is
 `MVXP:GA2FXP4SEUGDX5FCEKYTA6VOJAOVKPT7YQWAM6V3C2XJTBBZZ2FLZ3BP`, wrapped by
 SAC `CBMB7BPC7WINV55FMRC7BEOZBYSZFBLZEMMXBJH4VTMS4IZBUZVOJPHG`. The proof

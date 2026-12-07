@@ -1,7 +1,7 @@
 
 ---
 name: Question / Help
-about: Ask for clarification or guidance about the ProcureSettle codebase
+about: Ask for clarification or guidance about the stellar-setts-procuresettle codebase
 title: ''
 labels: ''
 assignees: ''
@@ -9,7 +9,7 @@ assignees: ''
 
 ## Context
 
-Provide some background about the part of ProcureSettle you are
+Provide some background about the part of stellar-setts-procuresettle you are
 working on.
 
 Include relevant files, modules, contract functions, or development

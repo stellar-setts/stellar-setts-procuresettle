@@ -6,10 +6,10 @@ relevant project maintainer.
 
 ## Project and problem
 
-ProcureSettle is a Soroban purchase-order settlement contract. Fixed milestone
+stellar-setts-procuresettle is a Soroban purchase-order settlement contract. Fixed milestone
 escrow releases predetermined amounts, while a partial-delivery purchase order
 needs each payout to follow the quantities the buyer actually accepts at the
-stored unit prices. ProcureSettle calculates that amount from accepted receipt
+stored unit prices. stellar-setts-procuresettle calculates that amount from accepted receipt
 deltas. It records buyer acceptance; it does not verify physical delivery.
 
 The proposed review is deliberately bounded to one two-line PO and its
@@ -26,7 +26,7 @@ Testnet context and the supported setup.
 > Hi [Name],
 >
 > I’m looking for an independent reproduction and technical review of
-> ProcureSettle, a Soroban contract that calculates supplier payouts from
+> stellar-setts-procuresettle, a Soroban contract that calculates supplier payouts from
 > buyer-accepted receipt quantities and stored purchase-order prices. Could
 > you run the bounded proof on a disposable protocol-28 local ledger and review
 > the settlement arithmetic, authorization checks, and resulting state?
@@ -59,7 +59,7 @@ Testnet context and the supported setup.
   This can broaden the review beyond escrow-specific assumptions.
 - **Movix maintainers (narrow scope):** because the compatibility fixture maps
   values from pinned Movix source, its maintainers could check that mapping.
-  That would validate only the source/fixture correspondence, not ProcureSettle
+  That would validate only the source/fixture correspondence, not stellar-setts-procuresettle
   settlement behavior, integration, or endorsement.
 
 ## Bounded workflow and questions
@@ -101,7 +101,7 @@ in the examples and completing that setup:
 ```sh
 python3 scripts/local-flagship-proof.py \
   --config-dir "$STELLAR_CONFIG_DIR" \
-  --wasm target/wasm32v1-none/release/procuresettle.wasm \
+  --wasm target/wasm32v1-none/release/stellar-setts-procuresettle.wasm \
   --report-dir "$REPORT_DIR" \
   --issuer-identity stage6-issuer \
   --buyer-identity stage6-buyer --buyer-address "$STAGE6_BUYER" \
@@ -110,7 +110,7 @@ python3 scripts/local-flagship-proof.py \
 
 python3 scripts/local-cancellation-proof.py \
   --config-dir "$STELLAR_CONFIG_DIR" \
-  --wasm target/wasm32v1-none/release/procuresettle.wasm \
+  --wasm target/wasm32v1-none/release/stellar-setts-procuresettle.wasm \
   --report-dir "$REPORT_DIR" \
   --issuer-identity stage6-issuer \
   --buyer-identity stage6-buyer --buyer-address "$STAGE6_BUYER" \
@@ -138,7 +138,7 @@ token balances.
 ## Compatibility is not integration
 
 The Movix work is a bounded compatibility exercise: a read-only checker
-inspects pinned Movix source/fixture data, and a separate ProcureSettle
+inspects pinned Movix source/fixture data, and a separate stellar-setts-procuresettle
 Testnet run uses mapped numeric values. That run does not execute Movix code,
 share a deployment, or change Movix state. There is no Movix integration or
 external maintainer review recorded. Independent validation requested here

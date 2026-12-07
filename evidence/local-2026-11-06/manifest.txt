@@ -1,4 +1,4 @@
-ProcureSettle pinned-image local flagship proof
+stellar-setts-procuresettle pinned-image local flagship proof
 Recorded: 2026-11-06
 Verdict: PASS
 
@@ -9,7 +9,7 @@ Producer source:
   Flagship harness: scripts/local-flagship-proof.py
 
 Artifact:
-  target/wasm32v1-none/release/procuresettle.wasm
+  target/wasm32v1-none/release/stellar-setts-procuresettle.wasm
   Size: 25484 bytes
   SHA-256: 78b5c6dec22ad1cea497223ff411af544dcd1e9fd613b85514f2c5ae03873a7c
 
@@ -27,7 +27,7 @@ Environment:
 Invocation:
   python3 scripts/local-flagship-proof.py
     --config-dir <local-config>
-    --wasm target/wasm32v1-none/release/procuresettle.wasm
+    --wasm target/wasm32v1-none/release/stellar-setts-procuresettle.wasm
     --report-dir <report-dir>
     --issuer-identity stage6-issuer
     --buyer-identity stage6-buyer --buyer-address GDLOCANTD6KYJSLRZ26CGV2QRPVZZTAJ7LXCQGNKWCWJFOVFB4PFUOOM

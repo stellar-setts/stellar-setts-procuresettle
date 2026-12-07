@@ -6,10 +6,10 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT_DIR"
 
-WASM_FILE="target/wasm32v1-none/release/procuresettle.wasm"
+WASM_FILE="target/wasm32v1-none/release/stellar-setts-procuresettle.wasm"
 
 echo "======================================"
-echo " ProcureSettle Release WASM Build"
+echo " stellar-setts-procuresettle Release WASM Build"
 echo "======================================"
 
 if ! command -v stellar >/dev/null 2>&1; then
@@ -19,7 +19,7 @@ fi
 
 echo "Building optimized release contract..."
 
-if ! stellar contract build --locked --package procuresettle; then
+if ! stellar contract build --locked --package stellar-setts-procuresettle; then
     echo "Error: Contract release build failed." >&2
     exit 1
 fi

@@ -1,14 +1,14 @@
 # Storage TTL and renewal
 
 Soroban gives every contract data and code entry a time-to-live (TTL) measured
-in ledgers. ProcureSettle uses the standard bump-on-access pattern so that an
+in ledgers. stellar-setts-procuresettle uses the standard bump-on-access pattern so that an
 actively used purchase order stays live, without claiming permanent storage.
 TTL is a storage-lifecycle mechanism, not a business deadline or an
 authorization control.
 
 When an entry's TTL reaches zero the entry stops being live: persistent and
 instance entries become **archived** and must be restored before they can be
-used again, while temporary entries would be deleted permanently. ProcureSettle
+used again, while temporary entries would be deleted permanently. stellar-setts-procuresettle
 stores no temporary data.
 
 This page documents the renewal policy implemented in
@@ -172,7 +172,7 @@ Contract code never executes against an archived entry:
   no invocation can load the contract to perform the bumps above. Archived PO,
   line, receipt, and receipt-line entries can be restored individually by key.
 - A restored entry comes back at the network minimum TTL (currently
-  `2_073_600` ledgers, about 120 days), not automatically at ProcureSettle's
+  `2_073_600` ledgers, about 120 days), not automatically at stellar-setts-procuresettle's
   150-day target. Neither restoration nor an ordinary read/write invocation
   extends TTL by itself; a later successful **mutating** lifecycle call, or an
   explicit TTL extension, raises it to the target. A getter alone will not.
@@ -224,7 +224,7 @@ Reproduce with the repository-root checks:
 ```sh
 cargo fmt --all -- --check
 cargo test --workspace --locked
-stellar contract build --locked --package procuresettle
+stellar contract build --locked --package stellar-setts-procuresettle
 ```
 
 ## Sources

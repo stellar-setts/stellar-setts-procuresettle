@@ -1,6 +1,6 @@
-# ProcureSettle architecture
+# stellar-setts-procuresettle architecture
 
-ProcureSettle combines a Soroban purchase-order settlement contract with
+stellar-setts-procuresettle combines a Soroban purchase-order settlement contract with
 off-chain verification tools and versioned execution evidence. The contract is
 the source of settlement behavior; scripts and evidence make selected
 calculations and executions reproducible and reviewable.
@@ -19,7 +19,7 @@ calculations and executions reproducible and reviewable.
 - `docs/` describes the contract's data model and lifecycle, tool usage,
   evidence, limitations, and other project conventions.
 
-The root Cargo workspace currently consists of the `procuresettle` contract
+The root Cargo workspace currently consists of the `stellar-setts-procuresettle` contract
 crate. GitHub Actions configuration is in `.github/workflows/`.
 
 ## On-chain contract and off-chain verification

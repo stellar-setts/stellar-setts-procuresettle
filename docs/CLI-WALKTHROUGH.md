@@ -1,8 +1,8 @@
-# ProcureSettle CLI walkthrough
+# stellar-setts-procuresettle CLI walkthrough
 
 This walkthrough uses Stellar CLI 28.1.0 on a local standalone network. It
 creates three test identities, deploys a Stellar Asset Contract (SAC) and the
-ProcureSettle contract, then creates, accepts, and funds purchase order 101.
+stellar-setts-procuresettle contract, then creates, accepts, and funds purchase order 101.
 
 The example PO has one line: line ID 1, ordered quantity 50, and unit price
 10,000,000. Its stored total is 500,000,000 token base units. Quantities and
@@ -21,7 +21,7 @@ set -euo pipefail
 
 export CONFIG_DIR="$PWD/.stellar-walkthrough"
 export NETWORK=local
-export WASM="$PWD/target/wasm32v1-none/release/procuresettle.wasm"
+export WASM="$PWD/target/wasm32v1-none/release/stellar-setts-procuresettle.wasm"
 
 export PO_ID=101
 export LINE_ID=1
@@ -53,7 +53,7 @@ The network information should show passphrase
 ## Build the contract
 
 ```sh
-stellar contract build --locked --package procuresettle
+stellar contract build --locked --package stellar-setts-procuresettle
 
 test -f "$WASM"
 ```
@@ -113,7 +113,7 @@ export SAC_ID="$(
 printf 'SAC: %s\n' "$SAC_ID"
 ```
 
-## Deploy ProcureSettle
+## Deploy stellar-setts-procuresettle
 
 The issuer deploys the contract in this walkthrough; the issuer is not a party
 to the PO.

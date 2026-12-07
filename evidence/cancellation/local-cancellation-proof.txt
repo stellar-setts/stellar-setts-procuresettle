@@ -56,7 +56,7 @@ STDOUT:
 STDERR:
 
 
-$ stellar --config-dir $PRIVATE_CONFIG_DIR contract deploy --wasm /home/mxr/timi/Drips_projects/soroban-po-receipt-settlement/target/wasm32v1-none/release/procuresettle.wasm --source-account stage6-issuer --network local
+$ stellar --config-dir $PRIVATE_CONFIG_DIR contract deploy --wasm /home/mxr/timi/Drips_projects/soroban-po-receipt-settlement/target/wasm32v1-none/release/stellar-setts-procuresettle.wasm --source-account stage6-issuer --network local
 EXIT=0
 STDOUT:
 CBLEH5CXT3BEBHTWRK77XMOR2MQTS4RW6HSG4ILUBEQNIVAEBWJM4PV6

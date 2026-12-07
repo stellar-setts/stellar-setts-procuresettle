@@ -1,9 +1,9 @@
 
 .PHONY: build test fmt lint check check-evidence clean
 
-# Build the ProcureSettle Soroban contract.
+# Build the stellar-setts-procuresettle Soroban contract.
 build:
-	stellar contract build --locked --package procuresettle
+	stellar contract build --locked --package stellar-setts-procuresettle
 
 # Run all Rust workspace tests.
 test:

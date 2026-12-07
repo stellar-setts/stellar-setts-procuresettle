@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Common setup problems when building ProcureSettle or reproducing its local
+Common setup problems when building stellar-setts-procuresettle or reproducing its local
 proofs. Each entry lists the symptoms, the cause, and the fix. Tool versions
 are pinned in [`rust-toolchain.toml`](../rust-toolchain.toml),
 [`CONTRIBUTING.md`](../CONTRIBUTING.md), and

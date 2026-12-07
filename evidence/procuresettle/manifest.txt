@@ -1,4 +1,4 @@
-ProcureSettle local flagship proof
+stellar-setts-procuresettle local flagship proof
 
 Producer source SHA: 2e91c98440b20d26165bfe21186ded607072234c
 Producer tree: d6b008c68a4a3ad82d2af8d96ff9d007c5f62fe6
@@ -11,12 +11,12 @@ Rust: 1.95.0
 Cargo: 1.95.0
 soroban-sdk: 28.0.0
 Stellar CLI: 28.1.0 (c0f4d0da891bbf214c08b8c5035ae6db80e9a3bd)
-WASM filename: procuresettle.wasm
-WASM path: target/wasm32v1-none/release/procuresettle.wasm
+WASM filename: stellar-setts-procuresettle.wasm
+WASM path: target/wasm32v1-none/release/stellar-setts-procuresettle.wasm
 WASM size: 25,484 bytes
 WASM SHA-256: 78b5c6dec22ad1cea497223ff411af544dcd1e9fd613b85514f2c5ae03873a7c
 Host test count at producer revision: 64 passed
-Primary ProcureSettle deployment ID: CARTAOBTFH4WCRP6GH6OLZLUZIWRACKSCMGN5N7VJNYMONYWO4DYQ5AM
+Primary stellar-setts-procuresettle deployment ID: CARTAOBTFH4WCRP6GH6OLZLUZIWRACKSCMGN5N7VJNYMONYWO4DYQ5AM
 Settlement asset: local classic asset PSP:GCGJW6X3PNDW5XB2LCMV7BTNH36JBRDUMH2RSH2CJECPC2UDZGQCPSOR
 Settlement SAC ID: CA7EDKCXAK2VOAGLIO3ZPL3Z7APT7RYXJ2FYYRQHQ67D3TDUFGRJYO5V
 

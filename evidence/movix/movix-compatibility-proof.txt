@@ -1,11 +1,11 @@
-PROCURESETTLE / MOVIX TESTNET COMPATIBILITY PROOF
+stellar-setts-procuresettle / MOVIX TESTNET COMPATIBILITY PROOF
 
 Testnet execution date: 2026-10-18 UTC.
 Final read-only audit record: 2026-10-18T17:38:42.643769+00:00
-ProcureSettle contract source used for the artifact: 8153c07af135768823561dc548f15e1f70db2b57
-ProcureSettle contract source tree: fe9cf64605aa6b938c58805ad26417f8fd455318
+stellar-setts-procuresettle contract source used for the artifact: 8153c07af135768823561dc548f15e1f70db2b57
+stellar-setts-procuresettle contract source tree: fe9cf64605aa6b938c58805ad26417f8fd455318
 Proof harness checkout at final read-only audit: f56fdcc4164559e75d774828ef27d96a3affc9dc (the tracked script was subsequently corrected for transaction-hash bookkeeping)
-WASM: procuresettle.wasm / 25484 bytes / SHA-256 78b5c6dec22ad1cea497223ff411af544dcd1e9fd613b85514f2c5ae03873a7c
+WASM: stellar-setts-procuresettle.wasm / 25484 bytes / SHA-256 78b5c6dec22ad1cea497223ff411af544dcd1e9fd613b85514f2c5ae03873a7c
 Movix source: https://github.com/chrissstellee/Movix at 05f2ba1dbe72a8f46e546b4509281e54933708e4 (tree 3b6544f482b86e9a5f7810cc6b5ce9e31d5aae58)
 Testnet protocol: 29
 Network ID: cee0302d59844d32bdca915c8203dd44b33fbb7edc19051ea37abedf28ecd472
@@ -14,7 +14,7 @@ MOVIX FIXTURE AND INDEPENDENT MAPPING
 MOVIX-PO-0001 line 1: quantity 2 * unitPriceBaseUnits 125000000 = 250000000
 MOVIX-PO-0001 line 2: quantity 3 * unitPriceBaseUnits 72500000 = 217500000
 Independent total: 250000000 + 217500000 = 467500000
-ProcureSettle stored the same integer quantities and unit prices. No decimal or currency conversion was applied.
+stellar-setts-procuresettle stored the same integer quantities and unit prices. No decimal or currency conversion was applied.
 
 TESTNET IDENTITIES AND ASSET
 Issuer: GA2FXP4SEUGDX5FCEKYTA6VOJAOVKPT7YQWAM6V3C2XJTBBZZ2FLZ3BP
@@ -22,9 +22,9 @@ Buyer: GAT6HPNEZTO42LMCCS2VISFJXY2QJPIA6Q2ASB5TG6ROP2NIA66LRXBD
 Supplier: GC7CUJ6STI4MHXIBMCVFRRDKMLN4BGGJXQZL6WABPNGA7XAJWCDXTQPY
 Asset: MVXP:GA2FXP4SEUGDX5FCEKYTA6VOJAOVKPT7YQWAM6V3C2XJTBBZZ2FLZ3BP
 SAC: CBMB7BPC7WINV55FMRC7BEOZBYSZFBLZEMMXBJH4VTMS4IZBUZVOJPHG
-ProcureSettle contract: CDGZXUY4VRWKJ6GQMOPPWL6J3DR3ITXSHJICRCWG3VPG44YR7VIJ6JYK
+stellar-setts-procuresettle contract: CDGZXUY4VRWKJ6GQMOPPWL6J3DR3ITXSHJICRCWG3VPG44YR7VIJ6JYK
 PO ID: 17923441710900
-Initial asset balances: buyer 467500000, supplier 0, ProcureSettle contract 0.
+Initial asset balances: buyer 467500000, supplier 0, stellar-setts-procuresettle contract 0.
 
 TRANSACTION REFERENCES
 SAC setup/deployment transaction: 995d37d846584d56c7ac22a409b9813d85c23ced191083ad3c9b1a0b3b60147f
@@ -59,4 +59,4 @@ EXECUTION NOTE
 The Testnet harness needed a resumable continuation after CLI/orchestration interruptions. Submitted transactions were not retried. The final settlement transaction was fetched and confirmed successful; a subsequent read-only audit checked the current contract state, balances, both transfer events, and the preserved stale pre/post snapshots. The harness now preserves the settlement hash before performing balance reads.
 
 LIMITATION
-This is read-only source-model compatibility evidence, not a Movix integration. Movix does not use, endorse, adopt, or maintain ProcureSettle. It does not implement Movix's current amendment/exception policy. Testnet assets have no monetary value and the network is periodically reset.
+This is read-only source-model compatibility evidence, not a Movix integration. Movix does not use, endorse, adopt, or maintain stellar-setts-procuresettle. It does not implement Movix's current amendment/exception policy. Testnet assets have no monetary value and the network is periodically reset.

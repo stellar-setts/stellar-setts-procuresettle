@@ -1,4 +1,4 @@
-# ProcureSettle contract errors
+# stellar-setts-procuresettle contract errors
 
 The contract returns the following `PoError` codes. Read the current PO,
 receipt, and line records before retrying a rejected operation.
@@ -24,7 +24,7 @@ receipt, and line records before retrying a rejected operation.
 | 17 | `SettlementExceedsFunded` | The calculated payment is nonpositive or cumulative payment would exceed the PO's funding or total value. | Refresh the PO and receipt, reconcile the funded and paid amounts, and investigate the discrepancy before retrying. |
 
 Soroban authorization errors and token contract failures are reported
-separately from these ProcureSettle codes. For example, funding requires
+separately from these stellar-setts-procuresettle codes. For example, funding requires
 the recorded buyer to authorize the call and hold sufficient spendable tokens.
 
 See [current limitations](LIMITATIONS.md) for the numeric model and storage

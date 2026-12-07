@@ -6,11 +6,11 @@ set -euo pipefail
 ROOT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT_DIR"
 
-WASM_FILE="target/wasm32v1-none/release/procuresettle.wasm"
+WASM_FILE="target/wasm32v1-none/release/stellar-setts-procuresettle.wasm"
 MAX_SIZE=45000
 
 echo "======================================"
-echo " ProcureSettle WASM Size Checker"
+echo " stellar-setts-procuresettle WASM Size Checker"
 echo "======================================"
 
 if [ ! -f "$WASM_FILE" ]; then

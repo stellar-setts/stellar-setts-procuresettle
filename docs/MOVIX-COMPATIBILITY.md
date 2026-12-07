@@ -1,8 +1,8 @@
 # Movix compatibility boundary and verification method
 
-ProcureSettle contains a bounded, read-only compatibility proof for one pinned
+stellar-setts-procuresettle contains a bounded, read-only compatibility proof for one pinned
 Movix integer line-item fixture. The proof checks that the fixture can be
-represented by ProcureSettle's integer quantity and integer token-base-unit
+represented by stellar-setts-procuresettle's integer quantity and integer token-base-unit
 model, then independently recomputes the fixture total. It is a source-model
 check, not an integration test.
 
@@ -13,7 +13,7 @@ maintainer review, endorsement, adoption, or compatibility with Movix's entire
 product. It does not invoke Movix code, change Movix state, share a deployment,
 or validate Movix's UI, identity, shipment, dispute, amendment, or production
 escrow workflows. The same boundary applies to the separate Testnet experiment
-that uses mapped numeric terms: it exercises ProcureSettle with those terms,
+that uses mapped numeric terms: it exercises stellar-setts-procuresettle with those terms,
 not Movix itself.
 
 This scope agrees with [`docs/LIMITATIONS.md`](LIMITATIONS.md) and the review
@@ -26,14 +26,14 @@ boundary in [`docs/EXTERNAL-VALIDATION.md`](EXTERNAL-VALIDATION.md).
 blob identities before extracting the public `MOVIX-PO-0001` fixture. Its two
 lines are mapped without rounding or currency conversion:
 
-| Line | Movix quantity | Movix unit price (base units) | ProcureSettle line value |
+| Line | Movix quantity | Movix unit price (base units) | stellar-setts-procuresettle line value |
 | --- | ---: | ---: | ---: |
 | 1 | 2 | 125,000,000 | 250,000,000 |
 | 2 | 3 | 72,500,000 | 217,500,000 |
 | **Total** |  |  | **467,500,000** |
 
 The mapping preserves integer quantities, integer unit prices, and the
-quantity-times-unit-price calculation. ProcureSettle treats these values as
+quantity-times-unit-price calculation. stellar-setts-procuresettle treats these values as
 token base units; it does not infer decimals, currency exchange rates, taxes,
 fees, or Movix-specific semantics.
 

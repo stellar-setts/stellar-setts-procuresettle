@@ -1,6 +1,6 @@
 # Authorization for purchase orders and receipts
 
-ProcureSettle uses Soroban's `Address::require_auth()` to bind each
+stellar-setts-procuresettle uses Soroban's `Address::require_auth()` to bind each
 state-changing call to the party responsible for it. Creation checks the
 buyer address supplied with the order. Later calls use the addresses saved
 on that order. [Soroban authorization](https://developers.stellar.org/docs/learn/fundamentals/contract-development/authorization)

@@ -1,10 +1,10 @@
-ProcureSettle F4 Movix compatibility proof manifest
+stellar-setts-procuresettle F4 Movix compatibility proof manifest
 
 Testnet execution date: 2026-10-18 UTC
 Final read-only reconciliation record: 2026-10-18T17:38:42.643769+00:00
-Canonical ProcureSettle repository: https://github.com/starboytiimz/procuresettle
-ProcureSettle source revision used to build artifact: 8153c07af135768823561dc548f15e1f70db2b57
-ProcureSettle source tree: fe9cf64605aa6b938c58805ad26417f8fd455318
+Canonical stellar-setts-procuresettle repository: https://github.com/stellar-setts/stellar-setts-procuresettle
+stellar-setts-procuresettle source revision used to build artifact: 8153c07af135768823561dc548f15e1f70db2b57
+stellar-setts-procuresettle source tree: fe9cf64605aa6b938c58805ad26417f8fd455318
 Proof harness at final audit: scripts/movix-testnet-proof.py; SHA-256 187b4c0467a2603c609f9a26ea5b7898943b449b439352895f396b95d74c5f50
 Rust: rustc 1.95.0 (59807616e 2026-04-14)
 Cargo: cargo 1.95.0 (f2d3ce0bd 2026-03-21)
@@ -12,7 +12,7 @@ soroban-sdk: 28.0.0
 Stellar CLI: stellar 28.1.0 (c0f4d0da891bbf214c08b8c5035ae6db80e9a3bd)
 stellar-xdr 28.0.0 (d0f1330e43c3a2c0c616da30698b24140d4eea72)
 xdr (9c9c145953e80990d6ff1ae3a6a973a0ce6d0694)
-WASM: procuresettle.wasm; size 25484 bytes; SHA-256 78b5c6dec22ad1cea497223ff411af544dcd1e9fd613b85514f2c5ae03873a7c
+WASM: stellar-setts-procuresettle.wasm; size 25484 bytes; SHA-256 78b5c6dec22ad1cea497223ff411af544dcd1e9fd613b85514f2c5ae03873a7c
 
 Stellar Testnet protocol: 29
 Network ID: cee0302d59844d32bdca915c8203dd44b33fbb7edc19051ea37abedf28ecd472
@@ -34,9 +34,9 @@ Public F4 buyer: GAT6HPNEZTO42LMCCS2VISFJXY2QJPIA6Q2ASB5TG6ROP2NIA66LRXBD
 Public F4 supplier: GC7CUJ6STI4MHXIBMCVFRRDKMLN4BGGJXQZL6WABPNGA7XAJWCDXTQPY
 Classic test asset: MVXP:GA2FXP4SEUGDX5FCEKYTA6VOJAOVKPT7YQWAM6V3C2XJTBBZZ2FLZ3BP
 SAC contract ID: CBMB7BPC7WINV55FMRC7BEOZBYSZFBLZEMMXBJH4VTMS4IZBUZVOJPHG
-Fresh ProcureSettle contract ID: CDGZXUY4VRWKJ6GQMOPPWL6J3DR3ITXSHJICRCWG3VPG44YR7VIJ6JYK
+Fresh stellar-setts-procuresettle contract ID: CDGZXUY4VRWKJ6GQMOPPWL6J3DR3ITXSHJICRCWG3VPG44YR7VIJ6JYK
 PO ID: 17923441710900
-Initial balances (raw smallest units): buyer 467500000; supplier 0; ProcureSettle contract 0.
+Initial balances (raw smallest units): buyer 467500000; supplier 0; stellar-setts-procuresettle contract 0.
 
 Deployment: contract-instance creation transaction 1ecd6a7645fcf7f810cd7de8443e148c7228b16dda2260dd62f4721c5c5ce9ac; the exact WASM hash was already installed on Testnet, so this deployment did not require a separate code-upload transaction. On-network contract hash query and transaction metadata matched the local WASM SHA-256.
 Account funding tx hashes (issuer / buyer / supplier):
@@ -64,6 +64,6 @@ All 16 unique hashes are in transactions.json; each preserves result, meta, and 
 
 Semantics: receipt 1 = 197500000; stale receipt 2 = PoError #14 / QuantityExceedsRemaining, CLI exit 1, no submission, pre/post equal true; receipt 3 = 270000000; status Closed; funded/paid/refunded = 467500000/467500000/0; final buyer/supplier/contract balances = 0/467500000/0.
 
-The proof is read-only compatibility against the pinned line-item model, not an integration or Movix policy implementation. Movix does not use, endorse, adopt, or maintain ProcureSettle. Testnet assets have no monetary value; Testnet is periodically reset.
+The proof is read-only compatibility against the pinned line-item model, not an integration or Movix policy implementation. Movix does not use, endorse, adopt, or maintain stellar-setts-procuresettle. Testnet assets have no monetary value; Testnet is periodically reset.
 
 Checksum meaning: SHA-256 values identify the preserved bytes. A checksum alone does not establish that the experiment was correct.

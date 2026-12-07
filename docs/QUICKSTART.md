@@ -35,12 +35,12 @@ reports that `ensurepip` is unavailable.
 ```sh
 cargo fmt --all -- --check
 cargo test --workspace --locked
-stellar contract build --locked --package procuresettle
+stellar contract build --locked --package stellar-setts-procuresettle
 python3 scripts/verify-evidence-checksums.py
 ```
 
 Use `cargo fmt --all` to apply formatting before the check. The build produces
-`target/wasm32v1-none/release/procuresettle.wasm`.
+`target/wasm32v1-none/release/stellar-setts-procuresettle.wasm`.
 
 ## Run the Docker-based local proofs
 
@@ -98,7 +98,7 @@ python3 -m venv .venv-proof
 python -m pip install -r requirements-proof.txt
 python3 scripts/local-flagship-proof.py \
   --config-dir "$STELLAR_CONFIG_DIR" \
-  --wasm target/wasm32v1-none/release/procuresettle.wasm \
+  --wasm target/wasm32v1-none/release/stellar-setts-procuresettle.wasm \
   --report-dir "$REPORT_DIR" \
   --issuer-identity stage6-issuer \
   --buyer-identity stage6-buyer --buyer-address "$STAGE6_BUYER" \
@@ -106,7 +106,7 @@ python3 scripts/local-flagship-proof.py \
   --sac-id "$STAGE6_SAC"
 python3 scripts/local-cancellation-proof.py \
   --config-dir "$STELLAR_CONFIG_DIR" \
-  --wasm target/wasm32v1-none/release/procuresettle.wasm \
+  --wasm target/wasm32v1-none/release/stellar-setts-procuresettle.wasm \
   --report-dir "$REPORT_DIR" \
   --issuer-identity stage6-issuer \
   --buyer-identity stage6-buyer --buyer-address "$STAGE6_BUYER" \

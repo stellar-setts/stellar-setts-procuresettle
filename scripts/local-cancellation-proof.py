@@ -657,7 +657,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--config-dir", type=Path, required=True)
     parser.add_argument(
-        "--wasm", type=Path, default=Path("target/wasm32v1-none/release/procuresettle.wasm")
+        "--wasm", type=Path, default=Path("target/wasm32v1-none/release/stellar-setts-procuresettle.wasm")
     )
     parser.add_argument("--expected-wasm-size", type=int, default=EXPECTED_WASM_SIZE)
     parser.add_argument("--expected-wasm-sha256", default=EXPECTED_WASM_SHA)

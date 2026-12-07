@@ -1,16 +1,16 @@
-# ProcureSettle independent review packet
+# stellar-setts-procuresettle independent review packet
 
 ## Review target
 
-- **Latest tested revision:** [`ebeefae7a2e6765a2cb166d3b77be63656fd3d56`](https://github.com/starboytiimz/procuresettle/commit/ebeefae7a2e6765a2cb166d3b77be63656fd3d56)
-- **Latest hosted Actions run:** [42155230066](https://github.com/starboytiimz/procuresettle/actions/runs/42155230066)
-- **Verify job:** [127687683885](https://github.com/starboytiimz/procuresettle/actions/runs/42155230066/job/127687683885)
-- **Flagship proof job:** [127687683545](https://github.com/starboytiimz/procuresettle/actions/runs/42155230066/job/127687683545)
-- **Hosted proof artifact:** `procuresettle-hosted-flagship-proof`, artifact ID `13474451394`; [download from the workflow run](https://github.com/starboytiimz/procuresettle/actions/runs/42155230066#artifacts). It expires December 6, 2026.
+- **Latest tested revision:** [`ebeefae7a2e6765a2cb166d3b77be63656fd3d56`](https://github.com/stellar-setts/stellar-setts-procuresettle/commit/ebeefae7a2e6765a2cb166d3b77be63656fd3d56)
+- **Latest hosted Actions run:** [42155230066](https://github.com/stellar-setts/stellar-setts-procuresettle/actions/runs/42155230066)
+- **Verify job:** [127687683885](https://github.com/stellar-setts/stellar-setts-procuresettle/actions/runs/42155230066/job/127687683885)
+- **Flagship proof job:** [127687683545](https://github.com/stellar-setts/stellar-setts-procuresettle/actions/runs/42155230066/job/127687683545)
+- **Hosted proof artifact:** `procuresettle-hosted-flagship-proof`, artifact ID `13474451394`; [download from the workflow run](https://github.com/stellar-setts/stellar-setts-procuresettle/actions/runs/42155230066#artifacts). It expires December 6, 2026.
 
-The earlier successful run [42148702120](https://github.com/starboytiimz/procuresettle/actions/runs/42148702120) tested revision [`25726ae01f2e53e56cd94f43521db414992fa18b`](https://github.com/starboytiimz/procuresettle/commit/25726ae01f2e53e56cd94f43521db414992fa18b). No contract files changed between `25726ae` and `ebeefae`; the newer run is the latest hosted proof record, while the earlier run remains valid evidence for its tested revision. Both are project-controlled hosted executions, not independent external reproduction or review.
+The earlier successful run [42148702120](https://github.com/stellar-setts/stellar-setts-procuresettle/actions/runs/42148702120) tested revision [`25726ae01f2e53e56cd94f43521db414992fa18b`](https://github.com/stellar-setts/stellar-setts-procuresettle/commit/25726ae01f2e53e56cd94f43521db414992fa18b). No contract files changed between `25726ae` and `ebeefae`; the newer run is the latest hosted proof record, while the earlier run remains valid evidence for its tested revision. Both are project-controlled hosted executions, not independent external reproduction or review.
 
-ProcureSettle is a Soroban purchase-order settlement contract. It computes
+stellar-setts-procuresettle is a Soroban purchase-order settlement contract. It computes
 supplier payouts from buyer-accepted receipt quantity deltas and stored unit
 prices. This review scope is limited to the tested two-line settlement,
 stale-receipt rejection, cancellation authorization, and remaining-funds refund
@@ -32,7 +32,7 @@ From the repository root, build and run repository checks:
 ```sh
 cargo +1.95.0 fmt --all -- --check
 cargo +1.95.0 test --workspace --locked
-stellar contract build --locked --package procuresettle
+stellar contract build --locked --package stellar-setts-procuresettle
 python3 -m venv .venv-proof
 . .venv-proof/bin/activate
 python -m pip install -r requirements-proof.txt
@@ -45,7 +45,7 @@ the same local config, built WASM, identities, SAC, and report directory:
 ```sh
 python3 scripts/local-flagship-proof.py \
   --config-dir "$STELLAR_CONFIG_DIR" \
-  --wasm target/wasm32v1-none/release/procuresettle.wasm \
+  --wasm target/wasm32v1-none/release/stellar-setts-procuresettle.wasm \
   --report-dir "$REPORT_DIR" \
   --issuer-identity stage6-issuer \
   --buyer-identity stage6-buyer --buyer-address "$STAGE6_BUYER" \
@@ -54,7 +54,7 @@ python3 scripts/local-flagship-proof.py \
 
 python3 scripts/local-cancellation-proof.py \
   --config-dir "$STELLAR_CONFIG_DIR" \
-  --wasm target/wasm32v1-none/release/procuresettle.wasm \
+  --wasm target/wasm32v1-none/release/stellar-setts-procuresettle.wasm \
   --report-dir "$REPORT_DIR" \
   --issuer-identity stage6-issuer \
   --buyer-identity stage6-buyer --buyer-address "$STAGE6_BUYER" \

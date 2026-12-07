@@ -34,7 +34,7 @@ the repository. A possible future direction is not an implemented capability.
   demonstrated in a protocol-28 standalone local-ledger proof. This is local
   execution evidence, not a public Testnet or Mainnet cancellation proof.
 - **External validation:** the Movix exercise checks a pinned source fixture
-  and performs a ProcureSettle Testnet experiment using mapped numeric terms.
+  and performs a stellar-setts-procuresettle Testnet experiment using mapped numeric terms.
   It is not a Movix integration, policy implementation, maintainer review,
   endorsement, or adoption.
 - **Security:** the repository evidence is not a third-party security audit or

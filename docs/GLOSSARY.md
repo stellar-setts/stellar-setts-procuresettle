@@ -9,14 +9,14 @@ token transfers without a running Stellar network.
 ## Line Item
 
 An entry on a purchase order with its own identifier, ordered quantity, and
-unit price. ProcureSettle also tracks the cumulative accepted quantity for
+unit price. stellar-setts-procuresettle also tracks the cumulative accepted quantity for
 each line.
 
 ## Milestone Escrow
 
 An escrow model that releases predetermined amounts when agreed milestones
 are approved. See [Quantity-Derived Settlement](#quantity-derived-settlement)
-for the approach used by ProcureSettle.
+for the approach used by stellar-setts-procuresettle.
 
 ## Partial Settlement
 
@@ -27,7 +27,7 @@ order's remaining limits.
 ## Purchase Order (PO)
 
 A buyer's order to a supplier specifying what is being purchased. In
-ProcureSettle, the PO stores the parties, settlement asset, and line items,
+stellar-setts-procuresettle, the PO stores the parties, settlement asset, and line items,
 which determine the total value.
 
 ## Quantity-Derived Settlement

@@ -1,6 +1,6 @@
 # Token compatibility
 
-ProcureSettle uses the Soroban token interface rather than reimplementing token
+stellar-setts-procuresettle uses the Soroban token interface rather than reimplementing token
 balances or transfer logic. The contract creates a token client for the
 configured PO token with:
 
@@ -36,7 +36,7 @@ classic asset's issuer and account-policy behavior.
 A custom contract that implements SEP-41 or the compatible Soroban token interface
 may support the same `balance`, `transfer`, and other client calls, but the
 contract may define different administrative behavior and failure conditions.
-ProcureSettle does not inspect or assume issuer-specific behavior outside the
+stellar-setts-procuresettle does not inspect or assume issuer-specific behavior outside the
 token interface.
 
 Before using a custom token, deployment operators should verify and document:
@@ -48,7 +48,7 @@ Before using a custom token, deployment operators should verify and document:
 
 ## Decimals and base unit accounting
 
-ProcureSettle stores quantities and unit prices as integers. Its
+stellar-setts-procuresettle stores quantities and unit prices as integers. Its
 `PurchaseOrder.total_value`, funded value, paid value, and refunded value are
 positive token base units. The contract does not read or convert token decimals.
 
@@ -60,7 +60,7 @@ or prevent settlement.
 
 ## External risk factors
 
-The following external token behaviors are outside ProcureSettle's control:
+The following external token behaviors are outside stellar-setts-procuresettle's control:
 
 - Clawback or forced transfer behavior.
 - Frozen or blocked accounts.

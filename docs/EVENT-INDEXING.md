@@ -1,6 +1,6 @@
-# Index ProcureSettle events
+# Index stellar-setts-procuresettle events
 
-Collect events from the deployed ProcureSettle contract ID on your target
+Collect events from the deployed stellar-setts-procuresettle contract ID on your target
 network. An order ID is local to that deployment, so keep the network and
 contract ID with each indexed record.
 

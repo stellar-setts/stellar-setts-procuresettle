@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Decode ProcureSettle Soroban contract error codes into PoError descriptions.
+"""Decode stellar-setts-procuresettle Soroban contract error codes into PoError descriptions.
 
 Translates numeric contract error codes (1..=17) or raw Soroban CLI error
 strings such as `HostError: Error(Contract, #5)` into the matching `PoError`
@@ -175,7 +175,7 @@ def format_error(info: PoErrorInfo) -> str:
 
 
 def format_error_list() -> str:
-    lines = ["ProcureSettle PoError codes (1..=17):"]
+    lines = ["stellar-setts-procuresettle PoError codes (1..=17):"]
     for code in sorted(PO_ERRORS):
         info = PO_ERRORS[code]
         lines.append(f"  #{info.code:<2} {info.name:<26} {info.meaning}")
@@ -186,7 +186,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         prog="explain-error.py",
         description=(
-            "Translate ProcureSettle Soroban contract error codes (1..=17) "
+            "Translate stellar-setts-procuresettle Soroban contract error codes (1..=17) "
             "or raw CLI error messages into PoError details."
         ),
         epilog=(
@@ -238,7 +238,7 @@ def main(argv: list[str] | None = None) -> int:
         valid_max = max(PO_ERRORS)
         print(
             f"Error: unknown PoError code #{code} "
-            f"(valid ProcureSettle PoError codes are {valid_min}..={valid_max}).",
+            f"(valid stellar-setts-procuresettle PoError codes are {valid_min}..={valid_max}).",
             file=sys.stderr,
         )
         return 1

@@ -1,9 +1,9 @@
-# ProcureSettle state machine transition reference
+# stellar-setts-procuresettle state machine transition reference
 
 See [authorization patterns](AUTH-PATTERNS.md) for role checks and test examples.
 
 This document defines the complete state machine transition matrices for
-purchase orders (`PoStatus`) and receipts (`ReceiptStatus`) in ProcureSettle,
+purchase orders (`PoStatus`) and receipts (`ReceiptStatus`) in stellar-setts-procuresettle,
 reflecting the contract rules in
 [`contracts/po-settlement/src/lib.rs`](../contracts/po-settlement/src/lib.rs).
 
